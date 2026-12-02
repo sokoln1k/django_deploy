@@ -1,0 +1,24 @@
+[project]
+name = "prod"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "andrei_sokolov_13",email = "sokolov-andrey2004@mail.ru"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "asgiref (==3.6.0)",
+    "django (==4.2)",
+    "django-debug-toolbar (==4.0.0)",
+    "django-filter (==22.1)",
+    "djangorestframework (==3.14.0)",
+    "pillow (==9.4.0)",
+    "pytz (==2022.7.1)",
+    "sqlparse (==0.4.2)",
+    "gunicorn (>=27.0.1,<28.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
